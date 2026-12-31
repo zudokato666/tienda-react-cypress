@@ -1,0 +1,27 @@
+{
+  "name": "tienda-react-cypress",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5590",
+    "build": "vite build",
+    "preview": "vite preview --port 4730 --strictPort",
+    "cypress": "cypress open",
+    "test": "start-server-and-test preview http://localhost:4730 \"cypress run\""
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "jspdf": "^2.5.2",
+    "jspdf-autotable": "^3.8.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "cypress": "^14.2.0",
+    "start-server-and-test": "^3.0.14",
+    "vite": "^5.4.6"
+  }
+}
